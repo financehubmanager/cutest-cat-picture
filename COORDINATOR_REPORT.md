@@ -58,10 +58,25 @@
    submission (repo public / owner / created-after-open / commit-in-repo /
    duplicate snapshot — all satisfied by the repo state).
 
+## Submission — SELESAI
+
+- **Submission id:** `01a230ee-e48e-7533-b9c2-08e966102f38` (site name: "Certain Apex")
+- **Claim code:** `AF-1SY0T-4DEGT-BQKXW-W6AAV` (keep private — only the entrant sees it)
+- **Commit:** `0313589ead615065abd59a1a57fd44ebf1508ded`
+- **Repo:** https://github.com/financehubmanager/cutest-cat-picture
+- **Receipt:** 2026-12-01T09:28:12Z (16:28 WIB) — 2 jam 42 menit sebelum cutoff 19:10 WIB
+- **Stage:** `checked` — entry passed its checks; scored on the dev phase.
+  Verified via `status --submission`: all server checks pass, 0 failed.
+- **Result due:** 2026-12-23T16:10:00Z. Final heat at the deadline; blind rounds.
+- **Escrow:** `6XZXiNbNoXAhzipg2fgUwWHebZ1PhzctDTAxgoCK8BwH` (mainnet, open).
+
+Submit attempt 1 (commit 02374986) was REFUSED 422 `repo_readme` — README
+used shields.io badges; the site requires the three LIVE make.fun badges.
+Fixed README (live badge lines verbatim from the refusal), pushed, re-checked
+(14 passed, 0 failed), re-submitted — accepted 202. The refusal did not
+count against the day's entries.
+
 ## Remaining steps
 
-- Sim-judge clean panel verdict → write `SIM_JUDGE_REPORT.md`.
-- Push reports, re-bundle (fresh session file), re-check new HEAD.
-- Submit with `--keypair ~/workspace/makefun/makefun-keypair.json`,
-  verify `status --submission` (stage scored/checked, 0 failed),
-  record submission id + claim code here and in the final report.
+- None for this entry. Watcher run berikutnya memantau hasil final
+  (round-schedule + hasil via `rounds` / `status --submission`).
